@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="travel_recommendation.css">
+  <script src="travel_recommendation.js"></script>
+
+  <title>TravelWorld</title>
+
+</head>
+<body>
+<div class="page">
+  <nav class="navbar">
+    <div class="brand">
+      <img src="https://cdn-icons-png.flaticon.com/512/201/201623.png" alt="logo" />
+      <h1>TravelWorld</h1>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="travel_recommendation.html">Home</a></li>
+      <li><a href="about_us.html">About Us</a></li>
+      <li><a href="contact_us.html">Contact Us</a></li>
+    </ul>
+
+
+  </nav>
+
+  <section class="hero">
+    <div class="social">
+      <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-youtube"></i></a>
+    </div>
+
+    <div class="hero-content">
+      <h2 class="hero-title">Explore Dream Destinations</h2>
+
+      <div class="hero-text">
+       <h3>Get in touch</h3>
+      </div>
+    </div>
+    <div>
+      <br>
+      <!-- Recommendation Form -->
+      <section id="contact">
+        <div class="flex_center">
+          <fieldset>
+            <legend class="introduction">Contact Form</legend>
+            <br/>
+            <p><label >NAME:</label></p>
+            <input id="name" type="text" placeholder="Name"> <br/>
+            <p><label >EMAIl:</label></p>
+            <input id="email" type="email" placeholder="Enter Your Email"> <br/>
+            <p><label >MESSAGE:</label></p>
+            <textarea id="contactbox" cols="150" rows="4" placeholder="Message"></textarea>
+            <div class="flex_center">
+              <button class="book-btn" onclick="contactUs()">Submit</button>
+            </div>
+          </fieldset>
+        </div>
+      </section>
+      <div class="popup" id="popup">
+        <h3>Thanks for reaching out to us!</h3>
+        <button onclick="showPopup(false)">Ok</button>
+      </div>
+
+    </div>
+  </section>
+</div>
+</body>
+</html>
